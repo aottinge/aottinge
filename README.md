@@ -4,7 +4,7 @@
 Je m'intéresse surtout au **développement web full-stack** et aux **applications d'IA** (RAG, embeddings, LLM).
 
 - 🔍 Stage de 2e année chez **EIMI** : conception et déploiement d'un chatbot RAG sur l'intranet (extraction PDF, ChromaDB, API Python, interface JS)
-- 🌐 Portfolio : [aottinge.github.io/Portfolio-stage](https://aottinge.github.io/Portfolio-stage/)
+- 🌐 Portfolio : [https://aottinge.github.io/portfolio/](https://aottinge.github.io/portfolio/)
 - 💼 LinkedIn : [linkedin.com/in/axel-ottinger-03b088390](https://www.linkedin.com/in/axel-ottinger-03b088390)
 
 ### 🛠️ Technologies

@@ -25,4 +25,4 @@ Je m'intéresse surtout au **développement web full-stack** et aux **applicatio
 | [Reddit Cleaner](https://github.com/aottinge/Reddit-cleaner) | Extension Chrome pour masquer les éléments superflus de l'interface Reddit | JavaScript |
 | [Portfolio de stage](https://github.com/aottinge/Portfolio-stage) | Portfolio du stage EIMI (chatbot RAG) | HTML, CSS, JS |
 
-![Stats GitHub](https://github-readme-stats.vercel.app/api/top-langs/?username=aottinge&layout=compact&hide_border=true)
+
